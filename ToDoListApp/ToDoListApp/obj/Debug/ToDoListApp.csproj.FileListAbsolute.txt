@@ -1,0 +1,8 @@
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\bin\Debug\ToDoListApp.exe.config
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\bin\Debug\ToDoListApp.exe
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\bin\Debug\ToDoListApp.pdb
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.csproj.AssemblyReference.cache
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.csproj.SuggestedBindingRedirects.cache
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.csproj.CoreCompileInputs.cache
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.exe
+C:\Users\Sam\Documents\c#\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.pdb
